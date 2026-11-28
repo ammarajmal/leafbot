@@ -1,0 +1,24 @@
+# Python / tools
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# Editor caches (VS Code C++ IntelliSense database is ~1.5 GB and regenerates)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+# Data and models live outside git: /mnt/space/adev/datasets/leafbot, /mnt/space/adev/models/leafbot
+runs/
+data/
+*.bag
+*.mcap
+*.npz
+*.pt
+*.pth
+*.onnx
+*.engine
+# ROS 2 build output
+build/
+install/
+log/
