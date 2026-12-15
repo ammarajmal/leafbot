@@ -10,6 +10,22 @@ step as a learning project.
 > **Status: Day 1 of 7, in development.** Nothing below is implemented yet unless the status table says so.
 > Capabilities are labelled *proposed → implemented → tested → validated (on the rig) → demonstrated*.
 
+<p align="center"><img src="docs/figures/so101_home_rig.jpg" width="620" alt="SO-101 arm, potted plant and cameras on the home rig"></p>
+<p align="center"><sub>The LeafBot rig: SO-101 arm, a potted plant, an Intel RealSense L515 and two RGB cameras.</sub></p>
+
+<table>
+<tr>
+<td width="55%"><img src="docs/figures/pilot_three_view_tracking.jpg" alt="Pilot run: target leaf tracked in three camera views"></td>
+<td width="45%"><img src="docs/figures/so101_simulation.jpg" alt="Simulation of the SO-101 rig with four camera views"></td>
+</tr>
+<tr>
+<td align="center"><sub>Pilot run on this rig (Nov 2026): the selected leaf tracked across the L515 and two RGB views</sub></td>
+<td align="center"><sub>Simulation of the same rig with four camera views</sub></td>
+</tr>
+</table>
+
+<sub>These images come from pilot experiments on this rig during my NORMAN internship; LeafBot rebuilds the full system step by step (see Status).</sub>
+
 ## What it does (planned pipeline)
 
 ```
